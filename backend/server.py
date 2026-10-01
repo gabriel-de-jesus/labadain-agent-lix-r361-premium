@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 from fastapi import File, Form, UploadFile
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
-from typing import List, Literal, Optional
+from typing import Any, List, Literal, Optional
 from email.message import EmailMessage
 from pydantic import BaseModel
 from starlette.responses import StreamingResponse, JSONResponse, HTMLResponse
