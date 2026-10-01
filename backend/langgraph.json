@@ -1,7 +1,7 @@
 {
   "dependencies": ["."],
   "graphs": {
-    "agent": "./copy-labadain-agent/agent.py:graph"
+    "agent": "./server.py:graph"
   },
-  "env": ".env"
+  "env": "../.env"
 }

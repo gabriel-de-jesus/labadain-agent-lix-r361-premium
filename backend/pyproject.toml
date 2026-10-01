@@ -1,5 +1,5 @@
 [project]
-name = "copy-labadain-agent"
+name = "active-labadain-agent"
 version = "0.1.0"
 description = "Labadain Agent: An AI agent for various tasks."
 readme = "README.md"
