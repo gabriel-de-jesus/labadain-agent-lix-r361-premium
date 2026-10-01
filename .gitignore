@@ -1,0 +1,189 @@
+# =========================================================
+# Global
+# =========================================================
+
+# ---- Secrets / environment ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+*.cer
+secrets/
+credentials.json
+service-account*.json
+
+# ---- OS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- Editors / IDEs ----
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.atom/
+.history/
+.svn/
+*.sublime-project
+*.sublime-workspace
+
+# ---- Logs / temp ----
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# =========================================================
+# Backend (Python / LangGraph)
+# =========================================================
+backend/uv.lock
+backend/src/local-models/
+backend/.langgraph_api/
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.Python
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# Tests / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Model weights / data
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.ckpt
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================================================
+# Mobile (Flutter / Dart)
+# =========================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.build/
+.buildlog/
+.swiftpm/
+migrate_working_dir/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+mobile/build/
+mobile/coverage/
+
+# Android
+mobile/android/.gradle/
+mobile/android/gradle/wrapper/gradle-wrapper.jar
+mobile/android/local.properties
+mobile/android/key.properties
+mobile/android/captures/
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+mobile/android/app/google-services.json
+mobile/android/**/GeneratedPluginRegistrant.java
+*.class
+*.apk
+*.aab
+
+# iOS
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/.last_build_id
+mobile/ios/Flutter/App.framework
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/ephemeral/
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/Runner/GeneratedPluginRegistrant.*
+mobile/ios/Runner/GoogleService-Info.plist
+mobile/ios/**/xcuserdata/
+mobile/ios/**/*.xcworkspace/xcshareddata/swiftpm/
+mobile/ios/**/DerivedData/
+*.ipa
+*.dSYM.zip
+
+# macOS / Linux / Windows / Web desktop targets
+mobile/macos/Flutter/ephemeral/
+mobile/macos/Pods/
+mobile/macos/**/xcuserdata/
+mobile/linux/flutter/ephemeral/
+mobile/windows/flutter/ephemeral/
+mobile/windows/**/*.user
+
+# =========================================================
+# Frontend (Next.js / Node)
+# =========================================================
+frontend/package-lock.json
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+.swc/
+.cache/
+.eslintcache
+.parcel-cache/
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+storybook-static/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
